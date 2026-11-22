@@ -69,6 +69,47 @@
                     }
                 }
             };
+            function showCuriosityTab(tab) {
+                var activeBtn = document.getElementById("curiosity-tab-btn-active");
+                var archivedBtn = document.getElementById("curiosity-tab-btn-archived");
+                var activePanel = document.getElementById("curiosity-panel-active");
+                var archivedPanel = document.getElementById("curiosity-panel-archived");
+
+                if (!activeBtn || !archivedBtn || !activePanel || !archivedPanel) return;
+
+                if (tab === "archived") {
+                    activeBtn.classList.remove("active");
+                    archivedBtn.classList.add("active");
+                    activePanel.style.display = "none";
+                    archivedPanel.style.display = "block";
+                    if (window.history && window.history.replaceState) {
+                        window.history.replaceState(null, null, "#curiosity-archived");
+                    }
+                } else {
+                    archivedBtn.classList.remove("active");
+                    activeBtn.classList.add("active");
+                    archivedPanel.style.display = "none";
+                    activePanel.style.display = "block";
+                    if (window.history && window.history.replaceState) {
+                        window.history.replaceState(null, null, "#curiosity");
+                    }
+                }
+            }
+            function checkInitialCuriosityTab() {
+                if (window.location.hash === "#archived" || window.location.hash === "#curiosity-archived" || window._pendingCuriosityTab === "archived") {
+                    showCuriosityTab("archived");
+                    window._pendingCuriosityTab = null;
+                }
+            }
+            function handleHashAlias() {
+                if (window.location.hash === "#archived" || window.location.hash === "#curiosity-archived") {
+                    window._pendingCuriosityTab = "archived";
+                    window.location.hash = "#curiosity";
+                    showCuriosityTab("archived");
+                }
+            }
+            window.addEventListener("hashchange", handleHashAlias);
+            handleHashAlias();
             document.addEventListener("DOMContentLoaded", includeHTML);
         </script>
 <!-- Main -->
@@ -129,7 +170,7 @@
 <!--Poems -->
 <article id="blog-poems" style="display: none;">
 <div include-html="pages/blog-poems.html"></div>
-</article></div>
+</article>
 <!--Prose -->
 <article id="blog-prose" style="display: none;">
 <div include-html="pages/blog-prose.html"></div>
@@ -138,6 +179,7 @@
 <article id="blog-tales" style="display: none;">
 <div include-html="pages/blog-tales.html"></div>
 </article>
+</div>
 <!--Script to collapse each poem separately-->
 
 <footer id="footer">

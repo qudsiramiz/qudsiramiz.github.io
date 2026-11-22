@@ -1,23 +1,94 @@
-<h2 class="major">Curiosities</h2>
-<nav>
-<ul class="my-row" style="text-align:left; text-size-adjust:auto;">
-<li>
-<div class="text-6em">
-<p>
-<a href="#curiosity-rtsw">Real-time Solar Wind parameters</a>
-</p>
-<p></p>
-<p>
-<a href="#curiosity-books">The Book Section</a>
-</p>
-<p></p>
-<p>
-<a href="https://qudsiramiz.github.io/LUIGI/" target="_blank">The LUIGI Software</a>
-</p>
-<p></p>
-<p>
-<a href="./wc-2026-predictions/" target="_blank">WC 2026 Predictions</a>
-</p></div>
-</li>
-</ul>
-</nav>
+<style>
+.curiosity-tab-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: baseline;
+    margin: 0 0 2rem 0;
+    border-bottom: solid 1px rgba(255, 255, 255, 0.15);
+}
+.curiosity-tab-header h2 {
+    margin: 0;
+    padding-bottom: 0.5rem;
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.2s ease, border-bottom-color 0.2s ease, opacity 0.2s ease;
+    border-bottom: solid 2px transparent;
+    margin-bottom: -1px;
+}
+.curiosity-tab-header h2.active {
+    color: #ffffff;
+    border-bottom-color: #ffffff;
+    opacity: 1;
+}
+.curiosity-tab-header h2:not(.active) {
+    color: rgba(255, 255, 255, 0.45);
+    opacity: 0.7;
+}
+.curiosity-tab-header h2:not(.active):hover {
+    color: rgba(255, 255, 255, 0.85);
+    opacity: 1;
+}
+</style>
+
+<!-- Trigger for initial tab selection when loaded via includeHTML -->
+<img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" onload="if(typeof checkInitialCuriosityTab === 'function') checkInitialCuriosityTab();" style="display: none;" alt="init trigger">
+
+<div class="curiosity-tab-header">
+    <h2 id="curiosity-tab-btn-active" class="active" onclick="showCuriosityTab('active')">Curiosities</h2>
+    <h2 id="curiosity-tab-btn-archived" onclick="showCuriosityTab('archived')">Archived</h2>
+</div>
+
+<!-- Active Curiosities Panel -->
+<div id="curiosity-panel-active">
+    <nav>
+        <ul class="my-row" style="text-align:left; text-size-adjust:auto;">
+            <li>
+                <div class="text-6em">
+                    <p>
+                        <a href="#curiosity-books">The Book Section</a>
+                    </p>
+                    <p></p>
+                    <p>
+                        <a href="./other_html_files/inventory_plots/inventory_index.html" target="_blank">CDAWeb Data Inventory</a>
+                    </p>
+                    <p></p>
+                    <p>
+                        <a href="./other_html_files/mk_stats/time_series_dashboard.html" target="_blank">SPDF Time Series Dashboard</a>
+                    </p>
+                    <p></p>
+                    <p>
+                        <a href="./other_html_files/mk_stats/monthly_report_viewer.html" target="_blank">SPDF Monthly Reports &amp; Statistics Viewer</a>
+                    </p>
+                </div>
+            </li>
+        </ul>
+    </nav>
+</div>
+
+<!-- Archived Curiosities Panel -->
+<div id="curiosity-panel-archived" style="display: none;">
+    <nav>
+        <ul class="my-row" style="text-align:left; text-size-adjust:auto;">
+            <li>
+                <div class="text-6em">
+                    <p>
+                        <a href="https://qudsiramiz.github.io/LUIGI/" target="_blank">The LUIGI Software</a>
+                    </p>
+                    <p></p>
+                    <p>
+                        <a href="./lexi-time-series.html" target="_blank">LEXI Time Series</a>
+                    </p>
+                    <p></p>
+                    <p>
+                        <a href="./wc-2026-predictions/" target="_blank">WC 2026 Predictions</a>
+                    </p>
+                    <p></p>
+                    <p>
+                        <a href="#curiosity-rtsw">Real-time Solar Wind parameters</a>
+                    </p>
+                </div>
+            </li>
+        </ul>
+    </nav>
+</div>
