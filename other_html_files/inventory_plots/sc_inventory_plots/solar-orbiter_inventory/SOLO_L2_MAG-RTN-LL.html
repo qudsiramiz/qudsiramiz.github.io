@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>2021-09-05 00:00:03 UTC</code></td><td><code>2021-09-15 23:59:46 UTC</code></td></tr>
+            <tr><td><code>2021-09-05 00:00:03 UTC</code></td><td><code>2021-09-05 23:59:55 UTC</code></td></tr><tr><td><code>2021-09-06 00:00:03 UTC</code></td><td><code>2021-09-06 23:59:54 UTC</code></td></tr><tr><td><code>2021-09-07 00:00:02 UTC</code></td><td><code>2021-09-07 23:59:53 UTC</code></td></tr><tr><td><code>2021-09-08 00:00:01 UTC</code></td><td><code>2021-09-08 23:59:52 UTC</code></td></tr><tr><td><code>2021-09-09 00:00:00 UTC</code></td><td><code>2021-09-09 23:59:59 UTC</code></td></tr><tr><td><code>2021-09-10 00:00:07 UTC</code></td><td><code>2021-09-10 23:59:58 UTC</code></td></tr><tr><td><code>2021-09-11 00:00:06 UTC</code></td><td><code>2021-09-11 23:59:58 UTC</code></td></tr><tr><td><code>2021-09-12 00:00:06 UTC</code></td><td><code>2021-09-12 23:59:57 UTC</code></td></tr><tr><td><code>2021-09-13 00:00:05 UTC</code></td><td><code>2021-09-13 23:59:56 UTC</code></td></tr><tr><td><code>2021-09-14 00:00:04 UTC</code></td><td><code>2021-09-14 23:59:55 UTC</code></td></tr><tr><td><code>2021-09-15 00:00:03 UTC</code></td><td><code>2021-09-15 23:59:46 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:22:24 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:29:31 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2021-09-05T00:00:03Z", 950383000, "2021-09-15T23:59:46Z"]];
+    const plotIntervals = [["2021-09-05T00:00:03Z", 86392000, "2021-09-05T23:59:55Z"], ["2021-09-06T00:00:03Z", 86391000, "2021-09-06T23:59:54Z"], ["2021-09-07T00:00:02Z", 86391000, "2021-09-07T23:59:53Z"], ["2021-09-08T00:00:01Z", 86391000, "2021-09-08T23:59:52Z"], ["2021-09-09T00:00:00Z", 86399000, "2021-09-09T23:59:59Z"], ["2021-09-10T00:00:07Z", 86391000, "2021-09-10T23:59:58Z"], ["2021-09-11T00:00:06Z", 86392000, "2021-09-11T23:59:58Z"], ["2021-09-12T00:00:06Z", 86391000, "2021-09-12T23:59:57Z"], ["2021-09-13T00:00:05Z", 86391000, "2021-09-13T23:59:56Z"], ["2021-09-14T00:00:04Z", 86391000, "2021-09-14T23:59:55Z"], ["2021-09-15T00:00:03Z", 86383000, "2021-09-15T23:59:46Z"]];
     const fileIntervals = [["2021-09-05T00:00:03Z", "2021-09-05T23:59:55Z"], ["2021-09-06T00:00:03Z", "2021-09-06T23:59:54Z"], ["2021-09-07T00:00:02Z", "2021-09-07T23:59:53Z"], ["2021-09-08T00:00:01Z", "2021-09-08T23:59:52Z"], ["2021-09-09T00:00:00Z", "2021-09-09T23:59:59Z"], ["2021-09-10T00:00:07Z", "2021-09-10T23:59:58Z"], ["2021-09-11T00:00:06Z", "2021-09-11T23:59:58Z"], ["2021-09-12T00:00:06Z", "2021-09-12T23:59:57Z"], ["2021-09-13T00:00:05Z", "2021-09-13T23:59:56Z"], ["2021-09-14T00:00:04Z", "2021-09-14T23:59:55Z"], ["2021-09-15T00:00:03Z", "2021-09-15T23:59:46Z"]];
     const overallKpis = {
       cdfFiles: 11,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>SOLO_L2_MAG-RTN-LL</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>SOLO_L2_MAG-RTN-LL</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

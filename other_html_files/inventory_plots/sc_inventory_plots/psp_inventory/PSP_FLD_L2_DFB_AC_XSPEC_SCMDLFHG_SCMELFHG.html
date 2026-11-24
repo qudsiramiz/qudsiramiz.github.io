@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>2018-10-03 06:59:10 UTC</code></td><td><code>2018-10-03 16:14:22 UTC</code></td></tr><tr><td><code>2018-10-31 09:27:53 UTC</code></td><td><code>2018-11-11 22:40:54 UTC</code></td></tr>
+            <tr><td><code>2018-10-03 06:59:10 UTC</code></td><td><code>2018-10-03 16:14:22 UTC</code></td></tr><tr><td><code>2018-10-31 09:27:53 UTC</code></td><td><code>2018-10-31 23:59:56 UTC</code></td></tr><tr><td><code>2018-11-01 00:00:00 UTC</code></td><td><code>2018-11-01 23:59:56 UTC</code></td></tr><tr><td><code>2018-11-02 00:00:00 UTC</code></td><td><code>2018-11-02 23:59:56 UTC</code></td></tr><tr><td><code>2018-11-03 00:00:00 UTC</code></td><td><code>2018-11-03 23:59:57 UTC</code></td></tr><tr><td><code>2018-11-04 00:00:00 UTC</code></td><td><code>2018-11-04 23:59:57 UTC</code></td></tr><tr><td><code>2018-11-05 00:00:00 UTC</code></td><td><code>2018-11-05 23:59:57 UTC</code></td></tr><tr><td><code>2018-11-06 00:00:00 UTC</code></td><td><code>2018-11-06 23:59:57 UTC</code></td></tr><tr><td><code>2018-11-07 00:00:00 UTC</code></td><td><code>2018-11-07 23:59:58 UTC</code></td></tr><tr><td><code>2018-11-08 00:00:00 UTC</code></td><td><code>2018-11-08 23:59:58 UTC</code></td></tr><tr><td><code>2018-11-09 00:00:00 UTC</code></td><td><code>2018-11-09 23:59:58 UTC</code></td></tr><tr><td><code>2018-11-10 00:00:00 UTC</code></td><td><code>2018-11-10 23:59:56 UTC</code></td></tr><tr><td><code>2018-11-11 00:00:00 UTC</code></td><td><code>2018-11-11 22:40:54 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:22:10 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:29:20 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2018-10-03T06:59:10Z", 86400000, "2018-10-03T16:14:22Z"], ["2018-10-31T09:27:53Z", 997981000, "2018-11-11T22:40:54Z"]];
+    const plotIntervals = [["2018-10-03T06:59:10Z", 33312000, "2018-10-03T16:14:22Z"], ["2018-10-31T09:27:53Z", 52323000, "2018-10-31T23:59:56Z"], ["2018-11-01T00:00:00Z", 86396000, "2018-11-01T23:59:56Z"], ["2018-11-02T00:00:00Z", 86396000, "2018-11-02T23:59:56Z"], ["2018-11-03T00:00:00Z", 86397000, "2018-11-03T23:59:57Z"], ["2018-11-04T00:00:00Z", 86397000, "2018-11-04T23:59:57Z"], ["2018-11-05T00:00:00Z", 86397000, "2018-11-05T23:59:57Z"], ["2018-11-06T00:00:00Z", 86397000, "2018-11-06T23:59:57Z"], ["2018-11-07T00:00:00Z", 86398000, "2018-11-07T23:59:58Z"], ["2018-11-08T00:00:00Z", 86398000, "2018-11-08T23:59:58Z"], ["2018-11-09T00:00:00Z", 86398000, "2018-11-09T23:59:58Z"], ["2018-11-10T00:00:00Z", 86396000, "2018-11-10T23:59:56Z"], ["2018-11-11T00:00:00Z", 81654000, "2018-11-11T22:40:54Z"]];
     const fileIntervals = [["2018-10-03T06:59:10Z", "2018-10-03T16:14:22Z"], ["2018-10-31T09:27:53Z", "2018-10-31T23:59:56Z"], ["2018-11-01T00:00:00Z", "2018-11-01T23:59:56Z"], ["2018-11-02T00:00:00Z", "2018-11-02T23:59:56Z"], ["2018-11-03T00:00:00Z", "2018-11-03T23:59:57Z"], ["2018-11-04T00:00:00Z", "2018-11-04T23:59:57Z"], ["2018-11-05T00:00:00Z", "2018-11-05T23:59:57Z"], ["2018-11-06T00:00:00Z", "2018-11-06T23:59:57Z"], ["2018-11-07T00:00:00Z", "2018-11-07T23:59:58Z"], ["2018-11-08T00:00:00Z", "2018-11-08T23:59:58Z"], ["2018-11-09T00:00:00Z", "2018-11-09T23:59:58Z"], ["2018-11-10T00:00:00Z", "2018-11-10T23:59:56Z"], ["2018-11-11T00:00:00Z", "2018-11-11T22:40:54Z"]];
     const overallKpis = {
       cdfFiles: 13,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>PSP_FLD_L2_DFB_AC_XSPEC_SCMDLFHG_SCMELFHG</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>PSP_FLD_L2_DFB_AC_XSPEC_SCMDLFHG_SCMELFHG</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

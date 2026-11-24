@@ -209,7 +209,7 @@
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:22:27 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:29:35 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2020-01-27T11:04:41Z", 86400000, "2020-01-27T11:13:36Z"], ["2020-01-27T23:01:09Z", 86400000, "2020-01-27T23:14:16Z"], ["2020-01-28T23:00:29Z", 86400000, "2020-01-28T23:00:59Z"], ["2020-01-29T11:02:23Z", 86400000, "2020-01-29T11:13:44Z"], ["2020-01-29T23:00:55Z", 86400000, "2020-01-29T23:15:25Z"], ["2020-01-30T11:00:05Z", 86400000, "2020-01-30T11:13:22Z"], ["2020-01-30T22:59:58Z", 86400000, "2020-01-30T23:01:32Z"], ["2020-01-31T22:59:58Z", 86400000, "2020-01-31T23:01:36Z"]];
+    const plotIntervals = [["2020-01-27T11:04:41Z", 535000, "2020-01-27T11:13:36Z"], ["2020-01-27T23:01:09Z", 787000, "2020-01-27T23:14:16Z"], ["2020-01-28T23:00:29Z", 30000, "2020-01-28T23:00:59Z"], ["2020-01-29T11:02:23Z", 681000, "2020-01-29T11:13:44Z"], ["2020-01-29T23:00:55Z", 870000, "2020-01-29T23:15:25Z"], ["2020-01-30T11:00:05Z", 797000, "2020-01-30T11:13:22Z"], ["2020-01-30T22:59:58Z", 94000, "2020-01-30T23:01:32Z"], ["2020-01-31T22:59:58Z", 98000, "2020-01-31T23:01:36Z"]];
     const fileIntervals = [["2020-01-27T11:04:41Z", "2020-01-27T11:13:36Z"], ["2020-01-27T23:01:09Z", "2020-01-27T23:14:16Z"], ["2020-01-28T23:00:29Z", "2020-01-28T23:00:59Z"], ["2020-01-29T11:02:23Z", "2020-01-29T11:13:44Z"], ["2020-01-29T23:00:55Z", "2020-01-29T23:15:25Z"], ["2020-01-30T11:00:05Z", "2020-01-30T11:13:22Z"], ["2020-01-30T22:59:58Z", "2020-01-30T23:01:32Z"], ["2020-01-31T22:59:58Z", "2020-01-31T23:01:36Z"]];
     const overallKpis = {
       cdfFiles: 8,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>PSP_FLD_L2_DFB_DBM_DVDC</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>PSP_FLD_L2_DFB_DBM_DVDC</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];
