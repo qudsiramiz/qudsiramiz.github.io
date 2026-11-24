@@ -209,7 +209,7 @@
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:22:14 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:29:05 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2009-01-15T00:00:00Z", 86400000, "2009-01-15T01:00:00Z"]];
+    const plotIntervals = [["2009-01-15T00:00:00Z", 3600000, "2009-01-15T01:00:00Z"]];
     const fileIntervals = [["2009-01-15T00:00:00Z", "2009-01-15T01:00:00Z"]];
     const overallKpis = {
       cdfFiles: 1,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>THEMIS_R0_EFI</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>THEMIS_R0_EFI</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

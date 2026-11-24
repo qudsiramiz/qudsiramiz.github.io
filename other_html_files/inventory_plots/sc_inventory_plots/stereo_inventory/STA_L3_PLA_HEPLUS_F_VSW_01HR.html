@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>2007-04-01 00:00:00 UTC</code></td><td><code>2014-08-18 23:00:00 UTC</code></td></tr><tr><td><code>2015-11-17 00:00:00 UTC</code></td><td><code>2017-07-31 23:00:00 UTC</code></td></tr>
+            <tr><td><code>2007-04-01 00:00:00 UTC</code></td><td><code>2007-12-31 23:00:00 UTC</code></td></tr><tr><td><code>2008-01-01 00:00:00 UTC</code></td><td><code>2008-12-31 23:00:00 UTC</code></td></tr><tr><td><code>2009-01-01 00:00:00 UTC</code></td><td><code>2009-12-31 23:00:00 UTC</code></td></tr><tr><td><code>2010-01-01 00:00:00 UTC</code></td><td><code>2010-12-31 23:00:00 UTC</code></td></tr><tr><td><code>2011-01-01 00:00:00 UTC</code></td><td><code>2011-12-31 23:00:00 UTC</code></td></tr><tr><td><code>2012-01-01 00:00:00 UTC</code></td><td><code>2012-12-31 23:00:00 UTC</code></td></tr><tr><td><code>2013-01-01 00:00:00 UTC</code></td><td><code>2013-12-31 23:00:00 UTC</code></td></tr><tr><td><code>2014-01-01 00:00:00 UTC</code></td><td><code>2014-08-18 23:00:00 UTC</code></td></tr><tr><td><code>2015-11-17 00:00:00 UTC</code></td><td><code>2015-12-31 23:00:00 UTC</code></td></tr><tr><td><code>2016-01-01 00:00:00 UTC</code></td><td><code>2016-12-31 23:00:00 UTC</code></td></tr><tr><td><code>2017-01-01 00:00:00 UTC</code></td><td><code>2017-07-31 23:00:00 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:22:39 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:30:02 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2007-04-01T00:00:00Z", 233017200000, "2014-08-18T23:00:00Z"], ["2015-11-17T00:00:00Z", 53823600000, "2017-07-31T23:00:00Z"]];
+    const plotIntervals = [["2007-04-01T00:00:00Z", 23756400000, "2007-12-31T23:00:00Z"], ["2008-01-01T00:00:00Z", 31618800000, "2008-12-31T23:00:00Z"], ["2009-01-01T00:00:00Z", 31532400000, "2009-12-31T23:00:00Z"], ["2010-01-01T00:00:00Z", 31532400000, "2010-12-31T23:00:00Z"], ["2011-01-01T00:00:00Z", 31532400000, "2011-12-31T23:00:00Z"], ["2012-01-01T00:00:00Z", 31618800000, "2012-12-31T23:00:00Z"], ["2013-01-01T00:00:00Z", 31532400000, "2013-12-31T23:00:00Z"], ["2014-01-01T00:00:00Z", 19868400000, "2014-08-18T23:00:00Z"], ["2015-11-17T00:00:00Z", 3884400000, "2015-12-31T23:00:00Z"], ["2016-01-01T00:00:00Z", 31618800000, "2016-12-31T23:00:00Z"], ["2017-01-01T00:00:00Z", 18313200000, "2017-07-31T23:00:00Z"]];
     const fileIntervals = [["2007-04-01T00:00:00Z", "2007-12-31T23:00:00Z"], ["2008-01-01T00:00:00Z", "2008-12-31T23:00:00Z"], ["2009-01-01T00:00:00Z", "2009-12-31T23:00:00Z"], ["2010-01-01T00:00:00Z", "2010-12-31T23:00:00Z"], ["2011-01-01T00:00:00Z", "2011-12-31T23:00:00Z"], ["2012-01-01T00:00:00Z", "2012-12-31T23:00:00Z"], ["2013-01-01T00:00:00Z", "2013-12-31T23:00:00Z"], ["2014-01-01T00:00:00Z", "2014-08-18T23:00:00Z"], ["2015-11-17T00:00:00Z", "2015-12-31T23:00:00Z"], ["2016-01-01T00:00:00Z", "2016-12-31T23:00:00Z"], ["2017-01-01T00:00:00Z", "2017-07-31T23:00:00Z"]];
     const overallKpis = {
       cdfFiles: 11,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>STA_L3_PLA_HEPLUS_F_VSW_01HR</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>STA_L3_PLA_HEPLUS_F_VSW_01HR</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

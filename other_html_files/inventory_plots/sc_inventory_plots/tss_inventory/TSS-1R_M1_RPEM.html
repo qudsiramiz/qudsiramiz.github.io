@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>1996-02-23 18:33:00 UTC</code></td><td><code>1996-02-23 18:34:05 UTC</code></td></tr><tr><td><code>1996-02-23 22:00:32 UTC</code></td><td><code>1996-02-23 22:18:00 UTC</code></td></tr><tr><td><code>1996-02-24 15:25:51 UTC</code></td><td><code>1996-02-24 16:04:04 UTC</code></td></tr><tr><td><code>1996-02-24 17:43:28 UTC</code></td><td><code>1996-02-24 17:45:38 UTC</code></td></tr><tr><td><code>1996-02-28 15:33:06 UTC</code></td><td><code>1996-02-28 15:48:03 UTC</code></td></tr><tr><td><code>1996-02-28 17:05:02 UTC</code></td><td><code>1996-02-28 17:24:46 UTC</code></td></tr><tr><td><code>1996-02-28 18:28:52 UTC</code></td><td><code>1996-02-28 23:16:00 UTC</code></td></tr>
+            <tr><td><code>1996-02-23 18:33:00 UTC</code></td><td><code>1996-02-23 18:34:05 UTC</code></td></tr><tr><td><code>1996-02-23 22:00:32 UTC</code></td><td><code>1996-02-23 22:18:00 UTC</code></td></tr><tr><td><code>1996-02-24 15:25:51 UTC</code></td><td><code>1996-02-24 15:26:55 UTC</code></td></tr><tr><td><code>1996-02-24 16:02:59 UTC</code></td><td><code>1996-02-24 16:04:04 UTC</code></td></tr><tr><td><code>1996-02-24 17:43:28 UTC</code></td><td><code>1996-02-24 17:45:38 UTC</code></td></tr><tr><td><code>1996-02-28 15:33:06 UTC</code></td><td><code>1996-02-28 15:48:03 UTC</code></td></tr><tr><td><code>1996-02-28 17:05:02 UTC</code></td><td><code>1996-02-28 17:24:46 UTC</code></td></tr><tr><td><code>1996-02-28 18:28:52 UTC</code></td><td><code>1996-02-28 23:16:00 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:21:45 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:28:44 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["1996-02-23T18:33:00Z", 86400000, "1996-02-23T18:34:05Z"], ["1996-02-23T22:00:32Z", 86400000, "1996-02-23T22:18:00Z"], ["1996-02-24T15:25:51Z", 86400000, "1996-02-24T16:04:04Z"], ["1996-02-24T17:43:28Z", 86400000, "1996-02-24T17:45:38Z"], ["1996-02-28T15:33:06Z", 86400000, "1996-02-28T15:48:03Z"], ["1996-02-28T17:05:02Z", 86400000, "1996-02-28T17:24:46Z"], ["1996-02-28T18:28:52Z", 86400000, "1996-02-28T23:16:00Z"]];
+    const plotIntervals = [["1996-02-23T18:33:00Z", 65000, "1996-02-23T18:34:05Z"], ["1996-02-23T22:00:32Z", 1048000, "1996-02-23T22:18:00Z"], ["1996-02-24T15:25:51Z", 64000, "1996-02-24T15:26:55Z"], ["1996-02-24T16:02:59Z", 65000, "1996-02-24T16:04:04Z"], ["1996-02-24T17:43:28Z", 130000, "1996-02-24T17:45:38Z"], ["1996-02-28T15:33:06Z", 897000, "1996-02-28T15:48:03Z"], ["1996-02-28T17:05:02Z", 1184000, "1996-02-28T17:24:46Z"], ["1996-02-28T18:28:52Z", 17228000, "1996-02-28T23:16:00Z"]];
     const fileIntervals = [["1996-02-23T18:33:00Z", "1996-02-23T18:34:05Z"], ["1996-02-23T22:00:32Z", "1996-02-23T22:18:00Z"], ["1996-02-24T15:25:51Z", "1996-02-24T15:26:55Z"], ["1996-02-24T16:02:59Z", "1996-02-24T16:04:04Z"], ["1996-02-24T17:43:28Z", "1996-02-24T17:45:38Z"], ["1996-02-28T15:33:06Z", "1996-02-28T15:48:03Z"], ["1996-02-28T17:05:02Z", "1996-02-28T17:24:46Z"], ["1996-02-28T18:28:52Z", "1996-02-28T23:16:00Z"]];
     const overallKpis = {
       cdfFiles: 8,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>TSS-1R_M1_RPEM</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>TSS-1R_M1_RPEM</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

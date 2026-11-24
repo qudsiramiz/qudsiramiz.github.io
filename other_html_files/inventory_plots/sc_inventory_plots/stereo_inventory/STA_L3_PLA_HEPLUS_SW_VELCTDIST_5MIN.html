@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>2007-02-14 00:00:00 UTC</code></td><td><code>2013-09-01 00:00:00 UTC</code></td></tr>
+            <tr><td><code>2007-02-14 00:00:00 UTC</code></td><td><code>2007-12-31 23:55:00 UTC</code></td></tr><tr><td><code>2008-01-01 00:00:00 UTC</code></td><td><code>2008-12-31 23:55:00 UTC</code></td></tr><tr><td><code>2009-01-01 00:00:00 UTC</code></td><td><code>2009-12-31 23:55:00 UTC</code></td></tr><tr><td><code>2010-01-01 00:00:00 UTC</code></td><td><code>2010-12-31 23:55:00 UTC</code></td></tr><tr><td><code>2011-01-01 00:00:00 UTC</code></td><td><code>2011-12-31 23:55:00 UTC</code></td></tr><tr><td><code>2012-01-01 00:00:00 UTC</code></td><td><code>2012-12-31 23:55:00 UTC</code></td></tr><tr><td><code>2013-01-01 00:00:00 UTC</code></td><td><code>2013-09-01 00:00:00 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:22:42 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:30:03 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2007-02-14T00:00:00Z", 206582400000, "2013-09-01T00:00:00Z"]];
+    const plotIntervals = [["2007-02-14T00:00:00Z", 27734100000, "2007-12-31T23:55:00Z"], ["2008-01-01T00:00:00Z", 31622100000, "2008-12-31T23:55:00Z"], ["2009-01-01T00:00:00Z", 31535700000, "2009-12-31T23:55:00Z"], ["2010-01-01T00:00:00Z", 31535700000, "2010-12-31T23:55:00Z"], ["2011-01-01T00:00:00Z", 31535700000, "2011-12-31T23:55:00Z"], ["2012-01-01T00:00:00Z", 31622100000, "2012-12-31T23:55:00Z"], ["2013-01-01T00:00:00Z", 20995200000, "2013-09-01T00:00:00Z"]];
     const fileIntervals = [["2007-02-14T00:00:00Z", "2007-12-31T23:55:00Z"], ["2008-01-01T00:00:00Z", "2008-12-31T23:55:00Z"], ["2009-01-01T00:00:00Z", "2009-12-31T23:55:00Z"], ["2010-01-01T00:00:00Z", "2010-12-31T23:55:00Z"], ["2011-01-01T00:00:00Z", "2011-12-31T23:55:00Z"], ["2012-01-01T00:00:00Z", "2012-12-31T23:55:00Z"], ["2013-01-01T00:00:00Z", "2013-09-01T00:00:00Z"]];
     const overallKpis = {
       cdfFiles: 7,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>STA_L3_PLA_HEPLUS_SW_VELCTDIST_5MIN</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>STA_L3_PLA_HEPLUS_SW_VELCTDIST_5MIN</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

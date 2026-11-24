@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>1996-02-25 20:28:08 UTC</code></td><td><code>1996-02-26 01:39:55 UTC</code></td></tr>
+            <tr><td><code>1996-02-25 20:28:08 UTC</code></td><td><code>1996-02-25 20:58:03 UTC</code></td></tr><tr><td><code>1996-02-25 21:00:01 UTC</code></td><td><code>1996-02-25 21:59:56 UTC</code></td></tr><tr><td><code>1996-02-25 21:59:59 UTC</code></td><td><code>1996-02-25 22:59:54 UTC</code></td></tr><tr><td><code>1996-02-25 22:59:58 UTC</code></td><td><code>1996-02-25 23:59:55 UTC</code></td></tr><tr><td><code>1996-02-26 00:00:02 UTC</code></td><td><code>1996-02-26 00:59:56 UTC</code></td></tr><tr><td><code>1996-02-26 01:00:03 UTC</code></td><td><code>1996-02-26 01:39:55 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:22:48 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:29:53 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["1996-02-25T20:28:08Z", 86400000, "1996-02-26T01:39:55Z"]];
+    const plotIntervals = [["1996-02-25T20:28:08Z", 1795000, "1996-02-25T20:58:03Z"], ["1996-02-25T21:00:01Z", 3595000, "1996-02-25T21:59:56Z"], ["1996-02-25T21:59:59Z", 3595000, "1996-02-25T22:59:54Z"], ["1996-02-25T22:59:58Z", 3597000, "1996-02-25T23:59:55Z"], ["1996-02-26T00:00:02Z", 3594000, "1996-02-26T00:59:56Z"], ["1996-02-26T01:00:03Z", 2392000, "1996-02-26T01:39:55Z"]];
     const fileIntervals = [["1996-02-25T20:28:08Z", "1996-02-25T20:58:03Z"], ["1996-02-25T21:00:01Z", "1996-02-25T21:59:56Z"], ["1996-02-25T21:59:59Z", "1996-02-25T22:59:54Z"], ["1996-02-25T22:59:58Z", "1996-02-25T23:59:55Z"], ["1996-02-26T00:00:02Z", "1996-02-26T00:59:56Z"], ["1996-02-26T01:00:03Z", "1996-02-26T01:39:55Z"]];
     const overallKpis = {
       cdfFiles: 6,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>TSS-1R_M1_RTRLP</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>TSS-1R_M1_RTRLP</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];
