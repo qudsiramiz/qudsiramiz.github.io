@@ -281,7 +281,7 @@
   </div>
 
   <script>
-    const allDatasets = [{"name": "CASSINI_HELIO1HR_POSITION", "instrument": "HELIO1HR", "product": "HELIO1HR", "cdf_count": 1, "active_days": 7273.958333333333, "coverage_pct": 100.0, "earliest": "1997-10-16", "latest": "2017-09-14", "intervals": [["1997-10-16 00:00:00", "2017-09-14 23:00:00"]], "page": "./CASSINI_HELIO1HR_POSITION.html"}, {"name": "CASSINI_MAG_1MIN_MAGNETIC_FIELD", "instrument": "MAG_1MIN", "product": "CDF", "cdf_count": 5, "active_days": 1600.89375, "coverage_pct": 98.82691409902296, "earliest": "2000-01-20", "latest": "2004-06-26", "intervals": [["2000-01-20 02:28:00", "2000-12-27 23:59:00"], ["2001-01-16 00:00:00", "2004-06-26 23:59:00"]], "page": "./CASSINI_MAG_1MIN_MAGNETIC_FIELD.html"}];
+    const allDatasets = [{"name": "CASSINI_HELIO1HR_POSITION", "instrument": "HELIO1HR", "product": "HELIO1HR", "cdf_count": 1, "active_days": 7273.958333333333, "coverage_pct": 100.0, "earliest": "1997-10-16", "latest": "2017-09-14", "intervals": [["1997-10-16 00:00:00", "2017-09-14 23:00:00"]], "page": "./CASSINI_HELIO1HR_POSITION.html"}, {"name": "CASSINI_MAG_1MIN_MAGNETIC_FIELD", "instrument": "MAG_1MIN", "product": "CDF", "cdf_count": 5, "active_days": 1600.89375, "coverage_pct": 98.82691409902296, "earliest": "2000-01-20", "latest": "2004-06-26", "intervals": [["2000-01-20 02:28:00", "2000-12-27 23:59:00"], ["2001-01-16 00:00:00", "2001-12-31 23:59:00"], ["2002-01-01 00:00:00", "2002-12-31 23:59:00"], ["2003-01-01 00:00:00", "2003-12-31 23:59:00"], ["2004-01-01 00:00:00", "2004-06-26 23:59:00"]], "page": "./CASSINI_MAG_1MIN_MAGNETIC_FIELD.html"}];
 
     function parseDateMs(str) {
       if (!str) return NaN;
@@ -454,7 +454,7 @@
         const color = colors[idx % colors.length];
         const d = item.d;
         item.validIntervals.forEach(inv => {
-          const durMs = Math.max(86400000, inv.eClamped - inv.sClamped);
+          const durMs = inv.eClamped - inv.sClamped;
           timelineData.y.push(d.name);
           timelineData.x.push(durMs);
           timelineData.base.push(new Date(inv.sClamped).toISOString());
@@ -799,6 +799,6 @@
     updateView();
     propagateQueryToLinks();
   </script>
-  <footer class="page-footer">This page was last updated on: 2026-11-17 17:20:22 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+  <footer class="page-footer">This page was last updated on: 2026-11-24 17:26:46 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
 </body>
 </html>

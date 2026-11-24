@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>2000-01-20 02:28:00 UTC</code></td><td><code>2000-12-27 23:59:00 UTC</code></td></tr><tr><td><code>2001-01-16 00:00:00 UTC</code></td><td><code>2004-06-26 23:59:00 UTC</code></td></tr>
+            <tr><td><code>2000-01-20 02:28:00 UTC</code></td><td><code>2000-12-27 23:59:00 UTC</code></td></tr><tr><td><code>2001-01-16 00:00:00 UTC</code></td><td><code>2001-12-31 23:59:00 UTC</code></td></tr><tr><td><code>2002-01-01 00:00:00 UTC</code></td><td><code>2002-12-31 23:59:00 UTC</code></td></tr><tr><td><code>2003-01-01 00:00:00 UTC</code></td><td><code>2003-12-31 23:59:00 UTC</code></td></tr><tr><td><code>2004-01-01 00:00:00 UTC</code></td><td><code>2004-06-26 23:59:00 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:20:22 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:26:45 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2000-01-20T02:28:00Z", 29626260000, "2000-12-27T23:59:00Z"], ["2001-01-16T00:00:00Z", 108691140000, "2004-06-26T23:59:00Z"]];
+    const plotIntervals = [["2000-01-20T02:28:00Z", 29626260000, "2000-12-27T23:59:00Z"], ["2001-01-16T00:00:00Z", 30239940000, "2001-12-31T23:59:00Z"], ["2002-01-01T00:00:00Z", 31535940000, "2002-12-31T23:59:00Z"], ["2003-01-01T00:00:00Z", 31535940000, "2003-12-31T23:59:00Z"], ["2004-01-01T00:00:00Z", 15379140000, "2004-06-26T23:59:00Z"]];
     const fileIntervals = [["2000-01-20T02:28:00Z", "2000-12-27T23:59:00Z"], ["2001-01-16T00:00:00Z", "2001-12-31T23:59:00Z"], ["2002-01-01T00:00:00Z", "2002-12-31T23:59:00Z"], ["2003-01-01T00:00:00Z", "2003-12-31T23:59:00Z"], ["2004-01-01T00:00:00Z", "2004-06-26T23:59:00Z"]];
     const overallKpis = {
       cdfFiles: 5,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>CASSINI_MAG_1MIN_MAGNETIC_FIELD</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>CASSINI_MAG_1MIN_MAGNETIC_FIELD</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];
