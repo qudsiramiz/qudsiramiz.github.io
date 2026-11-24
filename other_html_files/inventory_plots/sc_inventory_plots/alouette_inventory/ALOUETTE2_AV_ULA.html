@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>1965-11-29 06:20:12 UTC</code></td><td><code>1965-11-29 06:32:44 UTC</code></td></tr>
+            <tr><td><code>1965-11-29 06:20:12 UTC</code></td><td><code>1965-11-29 06:24:53 UTC</code></td></tr><tr><td><code>1965-11-29 06:24:54 UTC</code></td><td><code>1965-11-29 06:27:25 UTC</code></td></tr><tr><td><code>1965-11-29 06:27:26 UTC</code></td><td><code>1965-11-29 06:28:27 UTC</code></td></tr><tr><td><code>1965-11-29 06:28:28 UTC</code></td><td><code>1965-11-29 06:32:41 UTC</code></td></tr><tr><td><code>1965-11-29 06:32:42 UTC</code></td><td><code>1965-11-29 06:32:44 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:20:22 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:26:45 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["1965-11-29T06:20:12Z", 86400000, "1965-11-29T06:32:44Z"]];
+    const plotIntervals = [["1965-11-29T06:20:12Z", 281000, "1965-11-29T06:24:53Z"], ["1965-11-29T06:24:54Z", 151000, "1965-11-29T06:27:25Z"], ["1965-11-29T06:27:26Z", 61000, "1965-11-29T06:28:27Z"], ["1965-11-29T06:28:28Z", 253000, "1965-11-29T06:32:41Z"], ["1965-11-29T06:32:42Z", 2000, "1965-11-29T06:32:44Z"]];
     const fileIntervals = [["1965-11-29T06:20:12Z", "1965-11-29T06:20:16Z"], ["1965-11-29T06:20:16Z", "1965-11-29T06:20:46Z"], ["1965-11-29T06:20:46Z", "1965-11-29T06:21:15Z"], ["1965-11-29T06:21:15Z", "1965-11-29T06:21:47Z"], ["1965-11-29T06:21:47Z", "1965-11-29T06:21:49Z"], ["1965-11-29T06:21:49Z", "1965-11-29T06:22:19Z"], ["1965-11-29T06:22:19Z", "1965-11-29T06:22:49Z"], ["1965-11-29T06:22:49Z", "1965-11-29T06:23:20Z"], ["1965-11-29T06:23:20Z", "1965-11-29T06:23:50Z"], ["1965-11-29T06:23:50Z", "1965-11-29T06:24:21Z"], ["1965-11-29T06:24:21Z", "1965-11-29T06:24:53Z"], ["1965-11-29T06:24:54Z", "1965-11-29T06:25:24Z"], ["1965-11-29T06:25:24Z", "1965-11-29T06:25:55Z"], ["1965-11-29T06:25:55Z", "1965-11-29T06:26:25Z"], ["1965-11-29T06:26:25Z", "1965-11-29T06:26:55Z"], ["1965-11-29T06:26:55Z", "1965-11-29T06:27:25Z"], ["1965-11-29T06:27:26Z", "1965-11-29T06:27:58Z"], ["1965-11-29T06:27:58Z", "1965-11-29T06:28:27Z"], ["1965-11-29T06:28:28Z", "1965-11-29T06:28:59Z"], ["1965-11-29T06:28:59Z", "1965-11-29T06:29:31Z"], ["1965-11-29T06:29:31Z", "1965-11-29T06:29:32Z"], ["1965-11-29T06:29:32Z", "1965-11-29T06:30:04Z"], ["1965-11-29T06:30:04Z", "1965-11-29T06:30:05Z"], ["1965-11-29T06:30:05Z", "1965-11-29T06:30:36Z"], ["1965-11-29T06:30:36Z", "1965-11-29T06:31:08Z"], ["1965-11-29T06:31:08Z", "1965-11-29T06:31:38Z"], ["1965-11-29T06:31:38Z", "1965-11-29T06:32:10Z"], ["1965-11-29T06:32:10Z", "1965-11-29T06:32:41Z"], ["1965-11-29T06:32:42Z", "1965-11-29T06:32:44Z"]];
     const overallKpis = {
       cdfFiles: 29,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>ALOUETTE2_AV_ULA</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>ALOUETTE2_AV_ULA</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

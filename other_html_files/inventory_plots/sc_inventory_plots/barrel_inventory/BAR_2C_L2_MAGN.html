@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>2014-01-20 19:23:55 UTC</code></td><td><code>2014-01-25 07:46:19 UTC</code></td></tr>
+            <tr><td><code>2014-01-20 19:23:55 UTC</code></td><td><code>2014-01-20 23:59:59 UTC</code></td></tr><tr><td><code>2014-01-21 00:00:00 UTC</code></td><td><code>2014-01-21 23:59:59 UTC</code></td></tr><tr><td><code>2014-01-22 00:00:00 UTC</code></td><td><code>2014-01-22 23:59:59 UTC</code></td></tr><tr><td><code>2014-01-23 00:00:00 UTC</code></td><td><code>2014-01-23 23:59:59 UTC</code></td></tr><tr><td><code>2014-01-24 00:00:00 UTC</code></td><td><code>2014-01-24 23:59:59 UTC</code></td></tr><tr><td><code>2014-01-25 00:00:00 UTC</code></td><td><code>2014-01-25 07:46:19 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:21:52 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:28:12 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2014-01-20T19:23:55Z", 390144000, "2014-01-25T07:46:19Z"]];
+    const plotIntervals = [["2014-01-20T19:23:55Z", 16564000, "2014-01-20T23:59:59Z"], ["2014-01-21T00:00:00Z", 86399000, "2014-01-21T23:59:59Z"], ["2014-01-22T00:00:00Z", 86399000, "2014-01-22T23:59:59Z"], ["2014-01-23T00:00:00Z", 86399000, "2014-01-23T23:59:59Z"], ["2014-01-24T00:00:00Z", 86399000, "2014-01-24T23:59:59Z"], ["2014-01-25T00:00:00Z", 27979000, "2014-01-25T07:46:19Z"]];
     const fileIntervals = [["2014-01-20T19:23:55Z", "2014-01-20T23:59:59Z"], ["2014-01-21T00:00:00Z", "2014-01-21T23:59:59Z"], ["2014-01-22T00:00:00Z", "2014-01-22T23:59:59Z"], ["2014-01-23T00:00:00Z", "2014-01-23T23:59:59Z"], ["2014-01-24T00:00:00Z", "2014-01-24T23:59:59Z"], ["2014-01-25T00:00:00Z", "2014-01-25T07:46:19Z"]];
     const overallKpis = {
       cdfFiles: 6,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>BAR_2C_L2_MAGN</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>BAR_2C_L2_MAGN</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

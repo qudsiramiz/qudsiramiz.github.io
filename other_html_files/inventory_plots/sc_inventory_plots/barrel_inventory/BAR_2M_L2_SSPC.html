@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>2014-01-11 12:20:44 UTC</code></td><td><code>2014-01-13 09:37:45 UTC</code></td></tr>
+            <tr><td><code>2014-01-11 12:20:44 UTC</code></td><td><code>2014-01-11 23:59:20 UTC</code></td></tr><tr><td><code>2014-01-11 23:59:52 UTC</code></td><td><code>2014-01-12 23:59:10 UTC</code></td></tr><tr><td><code>2014-01-12 23:59:42 UTC</code></td><td><code>2014-01-13 09:37:45 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:22:25 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:28:50 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2014-01-11T12:20:44Z", 163021000, "2014-01-13T09:37:45Z"]];
+    const plotIntervals = [["2014-01-11T12:20:44Z", 41916000, "2014-01-11T23:59:20Z"], ["2014-01-11T23:59:52Z", 86358000, "2014-01-12T23:59:10Z"], ["2014-01-12T23:59:42Z", 34683000, "2014-01-13T09:37:45Z"]];
     const fileIntervals = [["2014-01-11T12:20:44Z", "2014-01-11T23:59:20Z"], ["2014-01-11T23:59:52Z", "2014-01-12T23:59:10Z"], ["2014-01-12T23:59:42Z", "2014-01-13T09:37:45Z"]];
     const overallKpis = {
       cdfFiles: 3,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>BAR_2M_L2_SSPC</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>BAR_2M_L2_SSPC</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

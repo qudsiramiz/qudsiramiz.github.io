@@ -180,7 +180,7 @@
       </div>
       <div class="kpi-card">
         <div class="kpi-label">Mission Span</div>
-        <div class="kpi-value" style="font-size: 14px;">1965-01-01 &rarr; 2026-11-17</div>
+        <div class="kpi-value" style="font-size: 14px;">1965-01-01 &rarr; 2026-11-24</div>
       </div>
     </div>
 
@@ -200,7 +200,7 @@
         <span style="font-size: 13px; color: var(--text-muted);">Date Range:</span>
         <input type="date" id="filter-start" value="1965-01-01" oninput="clearPresetHighlight()">
         <span style="color: var(--text-muted);">&rarr;</span>
-        <input type="date" id="filter-stop" value="2026-11-17" oninput="clearPresetHighlight()">
+        <input type="date" id="filter-stop" value="2026-11-24" oninput="clearPresetHighlight()">
         <button onclick="updateView()">Apply</button>
         <button type="button" class="btn-preset" data-preset="1y" onclick="presetRange('1y')">1 Year</button>
         <button type="button" class="btn-preset" data-preset="5y" onclick="presetRange('5y')">5 Years</button>
@@ -710,7 +710,7 @@
         const color = colors[idx % colors.length];
         const d = item.d;
         item.validIntervals.forEach(inv => {
-          const durMs = Math.max(86400000, inv.eClamped - inv.sClamped);
+          const durMs = inv.eClamped - inv.sClamped;
           timelineData.y.push(d.name);
           timelineData.x.push(durMs);
           timelineData.base.push(new Date(inv.sClamped).toISOString());
@@ -974,7 +974,7 @@
     }
 
     window._globalMinTimeMs = -157766400000;
-    window._globalMaxTimeMs = 1794936076837;
+    window._globalMaxTimeMs = 1795541281971;
 
     function exportPlotAsPng(divId, filename) {
       const plotDiv = document.getElementById(divId);
@@ -1055,6 +1055,6 @@
     updateView();
     propagateQueryToLinks();
   </script>
-  <footer class="page-footer">This page was last updated on: 2026-11-17 17:21:16 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+  <footer class="page-footer">This page was last updated on: 2026-11-24 17:28:01 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
 </body>
 </html>

@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>2014-01-30 12:32:36 UTC</code></td><td><code>2014-02-11 08:57:43 UTC</code></td></tr>
+            <tr><td><code>2014-01-30 12:32:36 UTC</code></td><td><code>2014-01-30 23:59:27 UTC</code></td></tr><tr><td><code>2014-01-30 23:59:59 UTC</code></td><td><code>2014-01-31 23:59:16 UTC</code></td></tr><tr><td><code>2014-01-31 23:59:48 UTC</code></td><td><code>2014-02-01 23:59:05 UTC</code></td></tr><tr><td><code>2014-02-01 23:59:37 UTC</code></td><td><code>2014-02-02 23:59:27 UTC</code></td></tr><tr><td><code>2014-02-02 23:59:59 UTC</code></td><td><code>2014-02-03 23:59:16 UTC</code></td></tr><tr><td><code>2014-02-03 23:59:48 UTC</code></td><td><code>2014-02-04 23:59:06 UTC</code></td></tr><tr><td><code>2014-02-04 23:59:38 UTC</code></td><td><code>2014-02-05 23:59:27 UTC</code></td></tr><tr><td><code>2014-02-05 23:59:59 UTC</code></td><td><code>2014-02-06 23:59:17 UTC</code></td></tr><tr><td><code>2014-02-06 23:59:49 UTC</code></td><td><code>2014-02-07 23:59:06 UTC</code></td></tr><tr><td><code>2014-02-07 23:59:38 UTC</code></td><td><code>2014-02-08 23:58:56 UTC</code></td></tr><tr><td><code>2014-02-08 23:59:28 UTC</code></td><td><code>2014-02-09 23:59:17 UTC</code></td></tr><tr><td><code>2014-02-09 23:59:49 UTC</code></td><td><code>2014-02-10 23:59:07 UTC</code></td></tr><tr><td><code>2014-02-10 23:59:39 UTC</code></td><td><code>2014-02-11 08:57:43 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:22:36 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:29:08 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2014-01-30T12:32:36Z", 1023907000, "2014-02-11T08:57:43Z"]];
+    const plotIntervals = [["2014-01-30T12:32:36Z", 41211000, "2014-01-30T23:59:27Z"], ["2014-01-30T23:59:59Z", 86357000, "2014-01-31T23:59:16Z"], ["2014-01-31T23:59:48Z", 86357000, "2014-02-01T23:59:05Z"], ["2014-02-01T23:59:37Z", 86390000, "2014-02-02T23:59:27Z"], ["2014-02-02T23:59:59Z", 86357000, "2014-02-03T23:59:16Z"], ["2014-02-03T23:59:48Z", 86358000, "2014-02-04T23:59:06Z"], ["2014-02-04T23:59:38Z", 86389000, "2014-02-05T23:59:27Z"], ["2014-02-05T23:59:59Z", 86358000, "2014-02-06T23:59:17Z"], ["2014-02-06T23:59:49Z", 86357000, "2014-02-07T23:59:06Z"], ["2014-02-07T23:59:38Z", 86358000, "2014-02-08T23:58:56Z"], ["2014-02-08T23:59:28Z", 86389000, "2014-02-09T23:59:17Z"], ["2014-02-09T23:59:49Z", 86358000, "2014-02-10T23:59:07Z"], ["2014-02-10T23:59:39Z", 32284000, "2014-02-11T08:57:43Z"]];
     const fileIntervals = [["2014-01-30T12:32:36Z", "2014-01-30T23:59:27Z"], ["2014-01-30T23:59:59Z", "2014-01-31T23:59:16Z"], ["2014-01-31T23:59:48Z", "2014-02-01T23:59:05Z"], ["2014-02-01T23:59:37Z", "2014-02-02T23:59:27Z"], ["2014-02-02T23:59:59Z", "2014-02-03T23:59:16Z"], ["2014-02-03T23:59:48Z", "2014-02-04T23:59:06Z"], ["2014-02-04T23:59:38Z", "2014-02-05T23:59:27Z"], ["2014-02-05T23:59:59Z", "2014-02-06T23:59:17Z"], ["2014-02-06T23:59:49Z", "2014-02-07T23:59:06Z"], ["2014-02-07T23:59:38Z", "2014-02-08T23:58:56Z"], ["2014-02-08T23:59:28Z", "2014-02-09T23:59:17Z"], ["2014-02-09T23:59:49Z", "2014-02-10T23:59:07Z"], ["2014-02-10T23:59:39Z", "2014-02-11T08:57:43Z"]];
     const overallKpis = {
       cdfFiles: 13,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>BAR_2P_L2_SSPC</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>BAR_2P_L2_SSPC</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

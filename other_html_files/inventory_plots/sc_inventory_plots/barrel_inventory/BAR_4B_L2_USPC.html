@@ -209,7 +209,7 @@
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:23:28 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:30:11 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2016-08-16T20:27:59Z", 86400000, "2016-08-17T03:45:17Z"]];
+    const plotIntervals = [["2016-08-16T20:27:59Z", 26238000, "2016-08-17T03:45:17Z"]];
     const fileIntervals = [["2016-08-16T20:27:59Z", "2016-08-16T23:59:59Z"], ["2016-08-16T23:59:59Z", "2016-08-17T03:45:17Z"]];
     const overallKpis = {
       cdfFiles: 2,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>BAR_4B_L2_USPC</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>BAR_4B_L2_USPC</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

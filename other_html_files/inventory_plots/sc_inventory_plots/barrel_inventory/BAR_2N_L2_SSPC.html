@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>2014-01-18 14:06:43 UTC</code></td><td><code>2014-01-19 02:22:06 UTC</code></td></tr>
+            <tr><td><code>2014-01-18 14:06:43 UTC</code></td><td><code>2014-01-18 23:59:11 UTC</code></td></tr><tr><td><code>2014-01-18 23:59:43 UTC</code></td><td><code>2014-01-19 02:22:06 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:22:28 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:28:56 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2014-01-18T14:06:43Z", 86400000, "2014-01-19T02:22:06Z"]];
+    const plotIntervals = [["2014-01-18T14:06:43Z", 35548000, "2014-01-18T23:59:11Z"], ["2014-01-18T23:59:43Z", 8543000, "2014-01-19T02:22:06Z"]];
     const fileIntervals = [["2014-01-18T14:06:43Z", "2014-01-18T23:59:11Z"], ["2014-01-18T23:59:43Z", "2014-01-19T02:22:06Z"]];
     const overallKpis = {
       cdfFiles: 2,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>BAR_2N_L2_SSPC</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>BAR_2N_L2_SSPC</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

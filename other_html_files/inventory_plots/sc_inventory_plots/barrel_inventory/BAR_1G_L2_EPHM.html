@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>2013-01-14 13:44:20 UTC</code></td><td><code>2013-01-27 08:16:45 UTC</code></td></tr>
+            <tr><td><code>2013-01-14 13:44:20 UTC</code></td><td><code>2013-01-14 23:59:52 UTC</code></td></tr><tr><td><code>2013-01-14 23:59:56 UTC</code></td><td><code>2013-01-15 23:59:54 UTC</code></td></tr><tr><td><code>2013-01-15 23:59:58 UTC</code></td><td><code>2013-01-16 23:59:55 UTC</code></td></tr><tr><td><code>2013-01-16 23:59:59 UTC</code></td><td><code>2013-01-17 23:16:13 UTC</code></td></tr><tr><td><code>2013-01-17 23:16:17 UTC</code></td><td><code>2013-01-18 23:59:55 UTC</code></td></tr><tr><td><code>2013-01-18 23:59:59 UTC</code></td><td><code>2013-01-19 23:59:53 UTC</code></td></tr><tr><td><code>2013-01-19 23:59:57 UTC</code></td><td><code>2013-01-20 23:59:54 UTC</code></td></tr><tr><td><code>2013-01-20 23:59:58 UTC</code></td><td><code>2013-01-21 23:59:52 UTC</code></td></tr><tr><td><code>2013-01-21 23:59:56 UTC</code></td><td><code>2013-01-22 23:59:54 UTC</code></td></tr><tr><td><code>2013-01-22 23:59:58 UTC</code></td><td><code>2013-01-23 23:04:24 UTC</code></td></tr><tr><td><code>2013-01-23 23:04:28 UTC</code></td><td><code>2013-01-24 23:59:53 UTC</code></td></tr><tr><td><code>2013-01-24 23:59:57 UTC</code></td><td><code>2013-01-25 23:59:55 UTC</code></td></tr><tr><td><code>2013-01-25 23:59:59 UTC</code></td><td><code>2013-01-26 23:59:53 UTC</code></td></tr><tr><td><code>2013-01-26 23:59:57 UTC</code></td><td><code>2013-01-27 08:16:45 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:20:35 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:26:57 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2013-01-14T13:44:20Z", 1103545000, "2013-01-27T08:16:45Z"]];
+    const plotIntervals = [["2013-01-14T13:44:20Z", 36932000, "2013-01-14T23:59:52Z"], ["2013-01-14T23:59:56Z", 86398000, "2013-01-15T23:59:54Z"], ["2013-01-15T23:59:58Z", 86397000, "2013-01-16T23:59:55Z"], ["2013-01-16T23:59:59Z", 83774000, "2013-01-17T23:16:13Z"], ["2013-01-17T23:16:17Z", 89018000, "2013-01-18T23:59:55Z"], ["2013-01-18T23:59:59Z", 86394000, "2013-01-19T23:59:53Z"], ["2013-01-19T23:59:57Z", 86397000, "2013-01-20T23:59:54Z"], ["2013-01-20T23:59:58Z", 86394000, "2013-01-21T23:59:52Z"], ["2013-01-21T23:59:56Z", 86398000, "2013-01-22T23:59:54Z"], ["2013-01-22T23:59:58Z", 83066000, "2013-01-23T23:04:24Z"], ["2013-01-23T23:04:28Z", 89725000, "2013-01-24T23:59:53Z"], ["2013-01-24T23:59:57Z", 86398000, "2013-01-25T23:59:55Z"], ["2013-01-25T23:59:59Z", 86394000, "2013-01-26T23:59:53Z"], ["2013-01-26T23:59:57Z", 29808000, "2013-01-27T08:16:45Z"]];
     const fileIntervals = [["2013-01-14T13:44:20Z", "2013-01-14T23:59:52Z"], ["2013-01-14T23:59:56Z", "2013-01-15T23:59:54Z"], ["2013-01-15T23:59:58Z", "2013-01-16T23:59:55Z"], ["2013-01-16T23:59:59Z", "2013-01-17T23:16:13Z"], ["2013-01-17T23:16:17Z", "2013-01-18T23:59:55Z"], ["2013-01-18T23:59:59Z", "2013-01-19T23:59:53Z"], ["2013-01-19T23:59:57Z", "2013-01-20T23:59:54Z"], ["2013-01-20T23:59:58Z", "2013-01-21T23:59:52Z"], ["2013-01-21T23:59:56Z", "2013-01-22T23:59:54Z"], ["2013-01-22T23:59:58Z", "2013-01-23T23:04:24Z"], ["2013-01-23T23:04:28Z", "2013-01-24T23:59:53Z"], ["2013-01-24T23:59:57Z", "2013-01-25T23:59:55Z"], ["2013-01-25T23:59:59Z", "2013-01-26T23:59:53Z"], ["2013-01-26T23:59:57Z", "2013-01-27T08:16:45Z"]];
     const overallKpis = {
       cdfFiles: 14,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>BAR_1G_L2_EPHM</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>BAR_1G_L2_EPHM</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];
