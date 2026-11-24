@@ -209,7 +209,7 @@
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:20:39 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:27:09 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2025-03-16T19:01:32Z", 86400000, "2025-03-16T21:14:59Z"]];
+    const plotIntervals = [["2025-03-16T19:01:32Z", 8007000, "2025-03-16T21:14:59Z"]];
     const fileIntervals = [["2025-03-16T19:01:32Z", "2025-03-16T20:00:23Z"], ["2025-03-16T20:00:23Z", "2025-03-16T21:01:14Z"], ["2025-03-16T21:01:14Z", "2025-03-16T21:14:59Z"]];
     const overallKpis = {
       cdfFiles: 3,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>CLPS-BGM1_LEXI_L1C-PHOTONS</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>CLPS-BGM1_LEXI_L1C-PHOTONS</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

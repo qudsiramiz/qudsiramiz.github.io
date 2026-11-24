@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>2019-06-28 00:00:00 UTC</code></td><td><code>2021-05-31 23:59:00 UTC</code></td></tr>
+            <tr><td><code>2019-06-28 00:00:00 UTC</code></td><td><code>2019-12-31 23:59:00 UTC</code></td></tr><tr><td><code>2020-01-01 00:00:00 UTC</code></td><td><code>2020-12-31 23:59:00 UTC</code></td></tr><tr><td><code>2021-01-01 00:00:00 UTC</code></td><td><code>2021-05-31 23:59:00 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:20:40 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:27:09 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["2019-06-28T00:00:00Z", 60825540000, "2021-05-31T23:59:00Z"]];
+    const plotIntervals = [["2019-06-28T00:00:00Z", 16156740000, "2019-12-31T23:59:00Z"], ["2020-01-01T00:00:00Z", 31622340000, "2020-12-31T23:59:00Z"], ["2021-01-01T00:00:00Z", 13046340000, "2021-05-31T23:59:00Z"]];
     const fileIntervals = [["2019-06-28T00:00:00Z", "2019-12-31T23:59:00Z"], ["2020-01-01T00:00:00Z", "2020-12-31T23:59:00Z"], ["2021-01-01T00:00:00Z", "2021-05-31T23:59:00Z"]];
     const overallKpis = {
       cdfFiles: 3,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>DSX-SET-EPHEMERIS</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>DSX-SET-EPHEMERIS</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

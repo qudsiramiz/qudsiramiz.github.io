@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>1978-08-13 00:00:00 UTC</code></td><td><code>1982-09-15 23:58:00 UTC</code></td></tr>
+            <tr><td><code>1978-08-13 00:00:00 UTC</code></td><td><code>1978-12-31 23:58:00 UTC</code></td></tr><tr><td><code>1979-01-01 00:00:00 UTC</code></td><td><code>1979-12-31 23:58:00 UTC</code></td></tr><tr><td><code>1980-01-01 00:00:00 UTC</code></td><td><code>1980-12-31 23:58:00 UTC</code></td></tr><tr><td><code>1981-01-01 00:00:00 UTC</code></td><td><code>1981-12-31 23:58:00 UTC</code></td></tr><tr><td><code>1982-01-01 00:00:00 UTC</code></td><td><code>1982-09-15 23:58:00 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:20:47 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:27:22 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["1978-08-13T00:00:00Z", 129167880000, "1982-09-15T23:58:00Z"]];
+    const plotIntervals = [["1978-08-13T00:00:00Z", 12182280000, "1978-12-31T23:58:00Z"], ["1979-01-01T00:00:00Z", 31535880000, "1979-12-31T23:58:00Z"], ["1980-01-01T00:00:00Z", 31622280000, "1980-12-31T23:58:00Z"], ["1981-01-01T00:00:00Z", 31535880000, "1981-12-31T23:58:00Z"], ["1982-01-01T00:00:00Z", 22291080000, "1982-09-15T23:58:00Z"]];
     const fileIntervals = [["1978-08-13T00:00:00Z", "1978-12-31T23:58:00Z"], ["1979-01-01T00:00:00Z", "1979-12-31T23:58:00Z"], ["1980-01-01T00:00:00Z", "1980-12-31T23:58:00Z"], ["1981-01-01T00:00:00Z", "1981-12-31T23:58:00Z"], ["1982-01-01T00:00:00Z", "1982-09-15T23:58:00Z"]];
     const overallKpis = {
       cdfFiles: 5,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>ISEE-3_MAGPLASMA_2MIN_MAGNETIC_FIELD_PLASMA</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>ISEE-3_MAGPLASMA_2MIN_MAGNETIC_FIELD_PLASMA</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

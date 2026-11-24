@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>1983-08-24 15:21:21 UTC</code></td><td><code>1983-08-24 15:21:52 UTC</code></td></tr><tr><td><code>1983-09-07 15:17:03 UTC</code></td><td><code>1983-09-07 15:30:24 UTC</code></td></tr><tr><td><code>1983-09-22 10:05:31 UTC</code></td><td><code>1983-09-22 10:05:58 UTC</code></td></tr><tr><td><code>1983-12-30 15:18:02 UTC</code></td><td><code>1983-12-30 15:19:33 UTC</code></td></tr>
+            <tr><td><code>1983-08-24 15:21:21 UTC</code></td><td><code>1983-08-24 15:21:52 UTC</code></td></tr><tr><td><code>1983-09-07 15:17:03 UTC</code></td><td><code>1983-09-07 15:17:36 UTC</code></td></tr><tr><td><code>1983-09-07 15:20:06 UTC</code></td><td><code>1983-09-07 15:21:23 UTC</code></td></tr><tr><td><code>1983-09-07 15:21:52 UTC</code></td><td><code>1983-09-07 15:30:24 UTC</code></td></tr><tr><td><code>1983-09-22 10:05:31 UTC</code></td><td><code>1983-09-22 10:05:58 UTC</code></td></tr><tr><td><code>1983-12-30 15:18:02 UTC</code></td><td><code>1983-12-30 15:19:33 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:22:13 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:29:02 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["1983-08-24T15:21:21Z", 86400000, "1983-08-24T15:21:52Z"], ["1983-09-07T15:17:03Z", 86400000, "1983-09-07T15:30:24Z"], ["1983-09-22T10:05:31Z", 86400000, "1983-09-22T10:05:58Z"], ["1983-12-30T15:18:02Z", 86400000, "1983-12-30T15:19:33Z"]];
+    const plotIntervals = [["1983-08-24T15:21:21Z", 31000, "1983-08-24T15:21:52Z"], ["1983-09-07T15:17:03Z", 33000, "1983-09-07T15:17:36Z"], ["1983-09-07T15:20:06Z", 77000, "1983-09-07T15:21:23Z"], ["1983-09-07T15:21:52Z", 512000, "1983-09-07T15:30:24Z"], ["1983-09-22T10:05:31Z", 27000, "1983-09-22T10:05:58Z"], ["1983-12-30T15:18:02Z", 91000, "1983-12-30T15:19:33Z"]];
     const fileIntervals = [["1983-08-24T15:21:21Z", "1983-08-24T15:21:52Z"], ["1983-09-07T15:17:03Z", "1983-09-07T15:17:19Z"], ["1983-09-07T15:17:19Z", "1983-09-07T15:17:36Z"], ["1983-09-07T15:20:06Z", "1983-09-07T15:20:37Z"], ["1983-09-07T15:20:36Z", "1983-09-07T15:21:07Z"], ["1983-09-07T15:21:07Z", "1983-09-07T15:21:23Z"], ["1983-09-07T15:21:52Z", "1983-09-07T15:22:23Z"], ["1983-09-07T15:22:23Z", "1983-09-07T15:22:53Z"], ["1983-09-07T15:22:53Z", "1983-09-07T15:23:23Z"], ["1983-09-07T15:23:23Z", "1983-09-07T15:23:53Z"], ["1983-09-07T15:23:52Z", "1983-09-07T15:24:23Z"], ["1983-09-07T15:24:22Z", "1983-09-07T15:24:53Z"], ["1983-09-07T15:24:52Z", "1983-09-07T15:25:23Z"], ["1983-09-07T15:25:22Z", "1983-09-07T15:25:52Z"], ["1983-09-07T15:25:52Z", "1983-09-07T15:26:22Z"], ["1983-09-07T15:26:22Z", "1983-09-07T15:26:52Z"], ["1983-09-07T15:26:52Z", "1983-09-07T15:27:22Z"], ["1983-09-07T15:27:22Z", "1983-09-07T15:27:52Z"], ["1983-09-07T15:27:52Z", "1983-09-07T15:28:22Z"], ["1983-09-07T15:28:21Z", "1983-09-07T15:28:51Z"], ["1983-09-07T15:28:51Z", "1983-09-07T15:29:09Z"], ["1983-09-07T15:29:09Z", "1983-09-07T15:29:25Z"], ["1983-09-07T15:29:25Z", "1983-09-07T15:29:42Z"], ["1983-09-07T15:29:42Z", "1983-09-07T15:29:59Z"], ["1983-09-07T15:29:59Z", "1983-09-07T15:30:24Z"], ["1983-09-22T10:05:31Z", "1983-09-22T10:05:58Z"], ["1983-12-30T15:18:02Z", "1983-12-30T15:18:31Z"], ["1983-12-30T15:18:31Z", "1983-12-30T15:18:48Z"], ["1983-12-30T15:18:48Z", "1983-12-30T15:19:17Z"], ["1983-12-30T15:19:16Z", "1983-12-30T15:19:33Z"]];
     const overallKpis = {
       cdfFiles: 30,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>I1_AV_KER</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>I1_AV_KER</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

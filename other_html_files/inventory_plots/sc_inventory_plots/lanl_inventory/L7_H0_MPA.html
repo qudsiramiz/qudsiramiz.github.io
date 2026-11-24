@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>1998-04-29 00:02:23 UTC</code></td><td><code>1998-05-09 23:57:09 UTC</code></td></tr>
+            <tr><td><code>1998-04-29 00:02:23 UTC</code></td><td><code>1998-04-29 23:57:24 UTC</code></td></tr><tr><td><code>1998-04-30 00:01:42 UTC</code></td><td><code>1998-04-30 23:58:10 UTC</code></td></tr><tr><td><code>1998-05-01 00:02:28 UTC</code></td><td><code>1998-05-01 23:57:29 UTC</code></td></tr><tr><td><code>1998-05-02 00:01:47 UTC</code></td><td><code>1998-05-02 23:58:15 UTC</code></td></tr><tr><td><code>1998-05-03 00:02:33 UTC</code></td><td><code>1998-05-03 23:57:34 UTC</code></td></tr><tr><td><code>1998-05-04 00:01:52 UTC</code></td><td><code>1998-05-04 23:58:20 UTC</code></td></tr><tr><td><code>1998-05-05 00:02:38 UTC</code></td><td><code>1998-05-05 23:58:25 UTC</code></td></tr><tr><td><code>1998-05-06 00:02:43 UTC</code></td><td><code>1998-05-06 23:57:45 UTC</code></td></tr><tr><td><code>1998-05-07 00:02:03 UTC</code></td><td><code>1998-05-07 23:58:30 UTC</code></td></tr><tr><td><code>1998-05-08 00:02:48 UTC</code></td><td><code>1998-05-08 23:57:50 UTC</code></td></tr><tr><td><code>1998-05-09 00:02:08 UTC</code></td><td><code>1998-05-09 23:57:09 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:20:52 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:27:26 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["1998-04-29T00:02:23Z", 950086000, "1998-05-09T23:57:09Z"]];
+    const plotIntervals = [["1998-04-29T00:02:23Z", 86101000, "1998-04-29T23:57:24Z"], ["1998-04-30T00:01:42Z", 86188000, "1998-04-30T23:58:10Z"], ["1998-05-01T00:02:28Z", 86101000, "1998-05-01T23:57:29Z"], ["1998-05-02T00:01:47Z", 86188000, "1998-05-02T23:58:15Z"], ["1998-05-03T00:02:33Z", 86101000, "1998-05-03T23:57:34Z"], ["1998-05-04T00:01:52Z", 86188000, "1998-05-04T23:58:20Z"], ["1998-05-05T00:02:38Z", 86147000, "1998-05-05T23:58:25Z"], ["1998-05-06T00:02:43Z", 86102000, "1998-05-06T23:57:45Z"], ["1998-05-07T00:02:03Z", 86187000, "1998-05-07T23:58:30Z"], ["1998-05-08T00:02:48Z", 86102000, "1998-05-08T23:57:50Z"], ["1998-05-09T00:02:08Z", 86101000, "1998-05-09T23:57:09Z"]];
     const fileIntervals = [["1998-04-29T00:02:23Z", "1998-04-29T23:57:24Z"], ["1998-04-30T00:01:42Z", "1998-04-30T23:58:10Z"], ["1998-05-01T00:02:28Z", "1998-05-01T23:57:29Z"], ["1998-05-02T00:01:47Z", "1998-05-02T23:58:15Z"], ["1998-05-03T00:02:33Z", "1998-05-03T23:57:34Z"], ["1998-05-04T00:01:52Z", "1998-05-04T23:58:20Z"], ["1998-05-05T00:02:38Z", "1998-05-05T23:58:25Z"], ["1998-05-06T00:02:43Z", "1998-05-06T23:57:45Z"], ["1998-05-07T00:02:03Z", "1998-05-07T23:58:30Z"], ["1998-05-08T00:02:48Z", "1998-05-08T23:57:50Z"], ["1998-05-09T00:02:08Z", "1998-05-09T23:57:09Z"]];
     const overallKpis = {
       cdfFiles: 11,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>L7_H0_MPA</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>L7_H0_MPA</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

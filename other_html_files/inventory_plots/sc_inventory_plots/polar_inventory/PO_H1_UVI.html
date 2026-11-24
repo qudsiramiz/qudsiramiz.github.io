@@ -209,7 +209,7 @@
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:21:48 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:28:40 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["1998-04-29T11:52:00Z", 86400000, "1998-04-29T13:31:00Z"], ["1998-04-30T14:17:00Z", 86400000, "1998-04-30T16:20:00Z"], ["1998-05-01T13:49:00Z", 86400000, "1998-05-01T14:35:00Z"], ["1998-05-07T10:23:00Z", 86400000, "1998-05-07T11:53:00Z"], ["1998-05-09T16:39:00Z", 86400000, "1998-05-09T20:20:00Z"]];
+    const plotIntervals = [["1998-04-29T11:52:00Z", 5940000, "1998-04-29T13:31:00Z"], ["1998-04-30T14:17:00Z", 7380000, "1998-04-30T16:20:00Z"], ["1998-05-01T13:49:00Z", 2760000, "1998-05-01T14:35:00Z"], ["1998-05-07T10:23:00Z", 5400000, "1998-05-07T11:53:00Z"], ["1998-05-09T16:39:00Z", 13260000, "1998-05-09T20:20:00Z"]];
     const fileIntervals = [["1998-04-29T11:52:00Z", "1998-04-29T13:31:00Z"], ["1998-04-30T14:17:00Z", "1998-04-30T16:20:00Z"], ["1998-05-01T13:49:00Z", "1998-05-01T14:35:00Z"], ["1998-05-07T10:23:00Z", "1998-05-07T11:53:00Z"], ["1998-05-09T16:39:00Z", "1998-05-09T20:20:00Z"]];
     const overallKpis = {
       cdfFiles: 5,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>PO_H1_UVI</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>PO_H1_UVI</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

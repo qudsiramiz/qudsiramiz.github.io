@@ -203,13 +203,13 @@
             <tr><th>Start Time (UTC)</th><th>Stop Time (UTC)</th></tr>
           </thead>
           <tbody>
-            <tr><td><code>1972-03-03 08:25:29 UTC</code></td><td><code>1975-11-17 14:58:02 UTC</code></td></tr>
+            <tr><td><code>1972-03-03 08:25:29 UTC</code></td><td><code>1972-12-31 23:59:36 UTC</code></td></tr><tr><td><code>1973-01-01 00:00:36 UTC</code></td><td><code>1973-12-31 23:59:59 UTC</code></td></tr><tr><td><code>1974-01-01 00:00:59 UTC</code></td><td><code>1974-12-31 23:59:04 UTC</code></td></tr><tr><td><code>1975-01-01 00:00:04 UTC</code></td><td><code>1975-11-17 14:58:02 UTC</code></td></tr>
           </tbody>
         </table>
       </div>
       
     </div>
-    <footer class="page-footer">This page was last updated on: 2026-11-17 17:21:04 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+    <footer class="page-footer">This page was last updated on: 2026-11-24 17:27:45 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
   </div>
 
   <script>
@@ -217,7 +217,7 @@
       const query = window.location.search || '';
       window.location.href = path + query;
     }
-    const plotIntervals = [["1972-03-03T08:25:29Z", 117009153000, "1975-11-17T14:58:02Z"]];
+    const plotIntervals = [["1972-03-03T08:25:29Z", 26235247000, "1972-12-31T23:59:36Z"], ["1973-01-01T00:00:36Z", 31535963000, "1973-12-31T23:59:59Z"], ["1974-01-01T00:00:59Z", 31535885000, "1974-12-31T23:59:04Z"], ["1975-01-01T00:00:04Z", 27701878000, "1975-11-17T14:58:02Z"]];
     const fileIntervals = [["1972-03-03T08:25:29Z", "1972-12-31T23:59:36Z"], ["1973-01-01T00:00:36Z", "1973-12-31T23:59:59Z"], ["1974-01-01T00:00:59Z", "1974-12-31T23:59:04Z"], ["1975-01-01T00:00:04Z", "1975-11-17T14:58:02Z"]];
     const overallKpis = {
       cdfFiles: 4,
@@ -276,7 +276,7 @@
       marker: { color: '#0284c7', line: { width: 0 } },
       hoverinfo: 'text',
       hovertext: plotIntervals.map(inv =>
-        `<b>PIONEER10_MAG_1MIN_MAGNETIC_FIELD</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 86400000).toFixed(2)} days`
+        `<b>PIONEER10_MAG_1MIN_MAGNETIC_FIELD</b><br>From: ${inv[0].replace('T', ' ').replace('Z', ' UTC')}<br>To: ${inv[2].replace('T', ' ').replace('Z', ' UTC')}<br>Duration: ${(inv[1] / 1000).toLocaleString()} seconds`
       ),
       showlegend: false
     }];

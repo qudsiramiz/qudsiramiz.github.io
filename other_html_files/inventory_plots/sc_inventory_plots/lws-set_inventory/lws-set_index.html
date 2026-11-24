@@ -297,7 +297,7 @@
   </div>
 
   <script>
-    const allDatasets = [{"name": "DSX-SET-CREDANCE-L1", "instrument": "DSX-SET-1", "product": "CREDANCE-L1", "cdf_count": 1, "active_days": 631.5940046296296, "coverage_pct": 100.0, "earliest": "2019-07-30", "latest": "2021-04-22", "intervals": [["2019-07-30 17:03:47", "2021-04-22 07:19:09"]], "page": "./DSX-SET-CREDANCE-L1.html"}, {"name": "DSX-SET-CREDANCE-L2", "instrument": "DSX-SET-1", "product": "CREDANCE-L2", "cdf_count": 1, "active_days": 631.5940046296296, "coverage_pct": 100.0, "earliest": "2019-07-30", "latest": "2021-04-22", "intervals": [["2019-07-30 17:03:47", "2021-04-22 07:19:09"]], "page": "./DSX-SET-CREDANCE-L2.html"}, {"name": "DSX-SET-EPHEMERIS", "instrument": "DSX-SET-1", "product": "EPHEMERIS-CDF", "cdf_count": 3, "active_days": 703.9979166666667, "coverage_pct": 99.99980271445186, "earliest": "2019-06-28", "latest": "2021-05-31", "intervals": [["2019-06-28 00:00:00", "2021-05-31 23:59:00"]], "page": "./DSX-SET-EPHEMERIS.html"}];
+    const allDatasets = [{"name": "DSX-SET-CREDANCE-L1", "instrument": "DSX-SET-1", "product": "CREDANCE-L1", "cdf_count": 1, "active_days": 631.5940046296296, "coverage_pct": 100.0, "earliest": "2019-07-30", "latest": "2021-04-22", "intervals": [["2019-07-30 17:03:47", "2021-04-22 07:19:09"]], "page": "./DSX-SET-CREDANCE-L1.html"}, {"name": "DSX-SET-CREDANCE-L2", "instrument": "DSX-SET-1", "product": "CREDANCE-L2", "cdf_count": 1, "active_days": 631.5940046296296, "coverage_pct": 100.0, "earliest": "2019-07-30", "latest": "2021-04-22", "intervals": [["2019-07-30 17:03:47", "2021-04-22 07:19:09"]], "page": "./DSX-SET-CREDANCE-L2.html"}, {"name": "DSX-SET-EPHEMERIS", "instrument": "DSX-SET-1", "product": "EPHEMERIS-CDF", "cdf_count": 3, "active_days": 703.9979166666667, "coverage_pct": 99.99980271445186, "earliest": "2019-06-28", "latest": "2021-05-31", "intervals": [["2019-06-28 00:00:00", "2019-12-31 23:59:00"], ["2020-01-01 00:00:00", "2020-12-31 23:59:00"], ["2021-01-01 00:00:00", "2021-05-31 23:59:00"]], "page": "./DSX-SET-EPHEMERIS.html"}];
 
     function parseDateMs(str) {
       if (!str) return NaN;
@@ -470,7 +470,7 @@
         const color = colors[idx % colors.length];
         const d = item.d;
         item.validIntervals.forEach(inv => {
-          const durMs = Math.max(86400000, inv.eClamped - inv.sClamped);
+          const durMs = inv.eClamped - inv.sClamped;
           timelineData.y.push(d.name);
           timelineData.x.push(durMs);
           timelineData.base.push(new Date(inv.sClamped).toISOString());
@@ -815,6 +815,6 @@
     updateView();
     propagateQueryToLinks();
   </script>
-  <footer class="page-footer">This page was last updated on: 2026-11-17 17:20:44 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
+  <footer class="page-footer">This page was last updated on: 2026-11-24 17:27:13 UTC. For any questions or comments, please contact SPDF support at: <a href="mailto:NASA-SPDF-Support@nasa.gov">NASA-SPDF-Support@nasa.gov</a></footer>
 </body>
 </html>
